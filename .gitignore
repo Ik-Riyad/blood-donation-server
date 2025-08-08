@@ -1,0 +1,4 @@
+node_modules
+.env
+.vercel
+blood-donation-a12-4846b-firebase-admin.json
